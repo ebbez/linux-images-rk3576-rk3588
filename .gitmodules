@@ -1,0 +1,9 @@
+[submodule "debian-images-rk3576-rk3588"]
+	path = debian-images-rk3576-rk3588
+	url = git@github.com:ebbez/debian-images-rk3576-rk3588.git
+[submodule "nixos-rk3588"]
+	path = nixos-rk3588
+	url = https://github.com/gnull/nixos-rk3588.git
+[submodule "nixos-aarch64-images"]
+	path = nixos-aarch64-images
+	url = https://github.com/Mic92/nixos-aarch64-images.git
